@@ -1,0 +1,9 @@
+package com.ndt.capstone.dto;
+
+import lombok.Data;
+
+
+@Data
+public class SizeDTO {
+    private String name;
+}

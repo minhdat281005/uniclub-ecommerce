@@ -1,0 +1,28 @@
+# Local credentials and machine-specific configuration
+.env
+.env.*
+!.env.example
+!.env.template
+
+# Java and Maven output
+**/target/
+**/.mvn/wrapper/maven-wrapper.jar
+
+# Frontend dependencies and build output
+**/node_modules/
+**/dist/
+
+# IDE and operating-system files
+**/.idea/
+**/.vs/
+**/.vscode/
+**/.DS_Store
+**/Thumbs.db
+**/*.iml
+**/*.ipr
+**/*.iws
+
+# Runtime data and logs
+**/data/
+**/kafka_data/
+**/*.log
